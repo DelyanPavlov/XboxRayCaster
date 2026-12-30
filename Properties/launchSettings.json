@@ -1,0 +1,20 @@
+{
+  "profiles": {
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    },
+    "Local ": {
+      "commandName": "MsixPackage",
+      "remoteDebugEnabled": false,
+      "authenticationMode": "Universal",
+      "remoteDebugMachine": "192.168.1.214"
+    },
+    "UWPHelloWorld:XBOX": {
+      "commandName": "MsixPackage",
+      "remoteDebugEnabled": true,
+      "authenticationMode": "Universal",
+      "remoteDebugMachine": "192.168.1.214"
+    }
+  }
+}
